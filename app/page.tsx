@@ -15,6 +15,7 @@ import {
 } from '@/components/icons'
 import { PHONE_HREF, WHATSAPP_HREF } from '@/components/site'
 import BookingForm from '@/components/BookingForm'
+import ClinicLocation from '@/components/ClinicLocation'
 
 const services = [
   {
@@ -75,6 +76,12 @@ const testimonials = [
     quote:
       'Anurag is an exceptional physiotherapist: knowledgeable, attentive, and genuinely caring. His tailored approach and constant encouragement helped me make consistent progress in recovery. Each session was purposeful and motivating. I felt truly supported throughout. Highly recommend Anurag to anyone looking for expert care with a personal touch.',
   },
+]
+
+const visitSteps = [
+  { icon: CalendarIcon, title: 'Request a visit', text: 'WhatsApp, call or fill in the quick form' },
+  { icon: PhoneIcon, title: 'We confirm in 15 minutes', text: 'Pick a time that suits you, same-day slots available' },
+  { icon: HomeIcon, title: 'Your physio comes to you', text: 'With all the equipment needed for your treatment' },
 ]
 
 const credentials = [
@@ -185,11 +192,50 @@ export default function Home() {
 
           <div className="relative mx-auto w-full max-w-md lg:max-w-none">
             <div className="absolute -inset-3 -z-10 rotate-2 rounded-[2rem] bg-gradient-to-br from-leaf-200 to-aqua-100" />
-            <img
-              src="/dr-anurag.jpg"
-              alt="Dr. Anurag Saini, physiotherapist"
-              className="aspect-[4/5] w-full rounded-[1.75rem] object-cover object-[center_20%] shadow-lift sm:aspect-[4/3] lg:aspect-[4/5]"
-            />
+            <div className="rounded-[1.75rem] bg-white p-6 pb-12 shadow-lift sm:p-8 sm:pb-14">
+              <span className="eyebrow">
+                <HomeIcon className="h-3.5 w-3.5" />
+                Home visit
+              </span>
+              <h2 className="mt-4 text-2xl font-extrabold tracking-tight text-navy-900">How it works</h2>
+
+              <ol className="mt-6 space-y-5">
+                {visitSteps.map(({ icon: Icon, title, text }, i) => (
+                  <li key={title} className="relative flex gap-4">
+                    {i < visitSteps.length - 1 && (
+                      <span className="absolute left-6 top-12 h-[calc(100%-1.75rem)] w-px bg-navy-100" aria-hidden="true" />
+                    )}
+                    <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-leaf-50 text-leaf-600">
+                      <Icon className="h-6 w-6" />
+                    </span>
+                    <div className="pt-1">
+                      <p className="font-semibold text-navy-900">{title}</p>
+                      <p className="text-sm text-navy-600">{text}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+
+              <div className="mt-7 border-t border-navy-100 pt-6">
+                <p className="text-xs font-semibold uppercase tracking-wider text-navy-600">We treat</p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  {services.map((service) => (
+                    <a
+                      key={service.title}
+                      href="#services"
+                      className="rounded-full bg-navy-50 px-3 py-1.5 text-sm font-medium text-navy-700 transition hover:bg-leaf-50 hover:text-leaf-700"
+                    >
+                      {service.title}
+                    </a>
+                  ))}
+                </div>
+              </div>
+
+              <a href="#contact" className="btn mt-7 w-full bg-navy-800 text-white shadow-soft hover:bg-navy-900 hover:shadow-lift focus-visible:ring-navy-200">
+                Request Appointment
+                <ArrowRightIcon className="h-5 w-5" />
+              </a>
+            </div>
             <div className="absolute -bottom-5 left-4 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 shadow-lift sm:left-6">
               <span className="grid h-10 w-10 place-items-center rounded-full bg-leaf-50 text-leaf-600">
                 <UsersIcon className="h-5 w-5" />
@@ -384,6 +430,8 @@ export default function Home() {
           <BookingForm />
         </div>
       </section>
+
+      <ClinicLocation />
 
       {/* FAQ */}
       <section id="faq" className="bg-navy-50/60 px-4 py-20 sm:px-6 lg:px-8 lg:py-28">

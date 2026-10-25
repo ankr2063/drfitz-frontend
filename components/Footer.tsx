@@ -1,5 +1,5 @@
 import { ClockIcon, MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from '@/components/icons'
-import { EMAIL, PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from '@/components/site'
+import { CLINIC_ADDRESS, CLINIC_AREA, CLINIC_MAPS_URL, EMAIL, PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from '@/components/site'
 
 const serviceLinks = ['Back & Neck Pain', 'Knee & Joint Pain', 'Sports Injuries', 'Post-Surgery Rehab', 'Neurological Rehab', 'Elderly Care']
 
@@ -7,6 +7,7 @@ const quickLinks = [
   { href: '/#about', label: 'About Dr. Anurag' },
   { href: '/#testimonials', label: 'Patient Reviews' },
   { href: '/#contact', label: 'Book Appointment' },
+  { href: '/#clinic', label: 'Clinic Location' },
   { href: '/privacy', label: 'Privacy Policy' },
   { href: '/terms', label: 'Terms of Service' },
 ]
@@ -57,7 +58,7 @@ export default function Footer() {
             <div>
               <h4 className="font-semibold text-white">Contact Info</h4>
               <ul className="mt-4 space-y-3 text-sm text-navy-200">
-                <li className="flex items-center gap-2.5"><MapPinIcon className="h-4 w-4 shrink-0 text-leaf-400" />Delhi NCR (All Areas)</li>
+                <li className="flex items-start gap-2.5"><MapPinIcon className="mt-0.5 h-4 w-4 shrink-0 text-leaf-400" /><a href={CLINIC_MAPS_URL} target="_blank" rel="noopener noreferrer" className="hover:text-white">Clinic: {CLINIC_ADDRESS || CLINIC_AREA}<br />Home visits: Delhi NCR (All Areas)</a></li>
                 <li className="flex items-center gap-2.5"><PhoneIcon className="h-4 w-4 shrink-0 text-leaf-400" /><a href={PHONE_HREF} className="hover:text-white">{PHONE_DISPLAY}</a></li>
                 <li className="flex items-center gap-2.5"><MailIcon className="h-4 w-4 shrink-0 text-leaf-400" /><a href={`mailto:${EMAIL}`} className="break-all hover:text-white">{EMAIL}</a></li>
                 <li className="flex items-center gap-2.5"><ClockIcon className="h-4 w-4 shrink-0 text-leaf-400" />7 AM to 9 PM (7 Days)</li>
