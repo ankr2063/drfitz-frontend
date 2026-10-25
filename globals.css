@@ -1,3 +1,47 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-white text-navy-800;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2.5 rounded-full px-6 py-3.5 text-base font-semibold transition duration-200 focus-visible:outline-none focus-visible:ring-4;
+  }
+  .btn-whatsapp {
+    @apply btn bg-leaf-500 text-white shadow-soft hover:bg-leaf-600 hover:shadow-lift focus-visible:ring-leaf-200;
+  }
+  .btn-outline {
+    @apply btn border border-navy-200 bg-white text-navy-800 hover:border-navy-800 hover:bg-navy-50 focus-visible:ring-navy-100;
+  }
+  .btn-light {
+    @apply btn bg-white text-navy-800 shadow-soft hover:bg-navy-50 focus-visible:ring-white/40;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full bg-leaf-50 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-leaf-700 ring-1 ring-inset ring-leaf-200;
+  }
+  .section-title {
+    @apply text-3xl font-extrabold tracking-tight text-navy-900 sm:text-4xl;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-navy-100 bg-white px-4 py-3.5 text-base text-navy-900 placeholder:text-navy-600/50 transition focus:border-aqua-500 focus:outline-none focus:ring-4 focus:ring-aqua-100;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-navy-700;
+  }
+}

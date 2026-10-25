@@ -41,7 +41,7 @@ export default function Booking() {
               </button>
             </form>
             <p className="text-sm text-gray-600 mt-4 text-center">
-              We'll confirm your appointment within 15 minutes.
+              We&apos;ll confirm your appointment within 15 minutes.
             </p>
           </div>
         </div>

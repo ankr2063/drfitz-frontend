@@ -42,7 +42,7 @@ export default function Services() {
         </div>
         <div className="text-center">
           <a href="https://wa.me/919999999999" className="bg-gradient-to-r from-lime-500 to-cyan-500 hover:from-lime-600 hover:to-cyan-600 text-white px-8 py-4 rounded-lg font-semibold inline-block transition-all shadow-lg transform hover:scale-105">
-            Not sure what's right for you? → Chat with our physiotherapist on WhatsApp
+            Not sure what&apos;s right for you? → Chat with our physiotherapist on WhatsApp
           </a>
         </div>
       </div>
