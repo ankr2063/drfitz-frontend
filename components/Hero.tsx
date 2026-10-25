@@ -21,10 +21,10 @@ export default function Hero() {
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-center">
         <div>
           <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            Get Expert Physiotherapy at Home in Delhi NCR — Pain Relief You Can Trust.
+            Get Expert Physiotherapy at Home in Delhi NCR: Pain Relief You Can Trust.
           </h1>
           <p className="text-xl text-gray-700 mb-8">
-            Certified physiotherapists helping you recover faster from back pain, sports injuries, and post-surgery stiffness — in the comfort of your home.
+            Certified physiotherapists helping you recover faster from back pain, sports injuries, and post-surgery stiffness, in the comfort of your home.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a href="https://wa.me/919999999999" className="bg-lime-500 hover:bg-lime-600 text-white px-8 py-4 rounded-lg font-semibold text-center transition-colors shadow-lg">

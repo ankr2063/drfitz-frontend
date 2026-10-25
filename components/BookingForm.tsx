@@ -50,7 +50,7 @@ export default function BookingForm() {
         </span>
         <h3 className="mt-6 text-2xl font-bold text-navy-900">Request received!</h3>
         <p className="mt-3 text-navy-600">
-          Thank you. We&apos;ll call you within 10–15 minutes to confirm your appointment.
+          Thank you. We&apos;ll call you within 10-15 minutes to confirm your appointment.
         </p>
         <button type="button" onClick={() => setStatus('idle')} className="btn-outline mt-8">
           Book another session
@@ -134,7 +134,7 @@ export default function BookingForm() {
       </form>
       <p className="mt-5 flex items-center justify-center gap-2 text-sm text-navy-600">
         <WhatsAppIcon className="h-4 w-4 text-leaf-600" />
-        We respond within 10–15 minutes
+        We respond within 10-15 minutes
       </p>
     </div>
   )

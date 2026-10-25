@@ -10,7 +10,6 @@ import {
   ShieldCheckIcon,
   StarIcon,
   Stars,
-  UserIcon,
   UsersIcon,
   WhatsAppIcon,
 } from '@/components/icons'
@@ -51,34 +50,37 @@ const services = [
 ]
 
 const stats = [
-  { value: '8+', label: 'Years experience' },
+  { value: '6+', label: 'Years experience' },
   { value: '500+', label: 'Patients treated' },
-  { value: '4.9★', label: 'Google rating' },
-  { value: '7 days', label: '7 AM – 9 PM' },
+  { value: '5.0★', label: 'Google rating' },
+  { value: '7 days', label: '7 AM to 9 PM' },
 ]
 
 const testimonials = [
   {
-    name: 'Rajesh Kumar',
-    location: 'Gurgaon',
-    quote: "My chronic back pain reduced significantly in just 3 sessions. Dr. Anurag's home visits saved me so much time and the treatment was highly professional.",
+    name: 'Ankit Kumar',
+    location: 'Vasant Kunj, Delhi',
+    quote:
+      "I had a fantastic experience with Anurag. After struggling with lower back pain for months, his personalized treatment plan made a noticeable difference within just a few sessions. He took the time to explain everything clearly and always ensured I was comfortable. I'm now pain-free and back to my regular workouts. Highly recommended!",
   },
   {
-    name: 'Priya Sharma',
-    location: 'Noida',
-    quote: 'After my knee surgery, Dr. Anurag helped me recover faster than expected. The convenience of home physiotherapy is unmatched.',
+    name: 'Pradeep Goyal',
+    location: 'Safdarjung Enclave, Delhi',
+    quote:
+      'Dr Anurag has been giving me physio sessions for more than 2 years. Before him, I tried several physios to get rid of my lower back pain but to no use. Amazingly, he solved my pain problem in only 7 sessions. Since then, whenever I need physio sessions, only one name comes to my mind and that is Dr Anurag. He has excellent knowledge of human anatomy and quickly understands the cause of the problem. Hats off to Dr Anurag and his in-depth knowledge. He is an expert in strengthening sessions too, for a long-term solution.',
   },
   {
-    name: 'Amit Gupta',
-    location: 'Delhi',
-    quote: 'Excellent service for my elderly father. Dr. Anurag is patient, professional, and really knows how to handle senior patients with care.',
+    name: 'Sachin Garg',
+    location: 'Malviya Nagar, Delhi',
+    quote:
+      'Anurag is an exceptional physiotherapist: knowledgeable, attentive, and genuinely caring. His tailored approach and constant encouragement helped me make consistent progress in recovery. Each session was purposeful and motivating. I felt truly supported throughout. Highly recommend Anurag to anyone looking for expert care with a personal touch.',
   },
 ]
 
 const credentials = [
   { icon: ShieldCheckIcon, title: 'Licensed Physiotherapist', text: 'BPT, MPT certified' },
   { icon: MapPinIcon, title: 'Delhi NCR Coverage', text: 'All major areas covered' },
-  { icon: ClockIcon, title: '8+ Years Experience', text: 'Treating all age groups' },
+  { icon: ClockIcon, title: '6+ Years Experience', text: 'Treating all age groups' },
   { icon: UsersIcon, title: '500+ Patients Treated', text: 'Successful recoveries' },
 ]
 
@@ -132,19 +134,6 @@ function SectionHeading({ eyebrow, title, subtitle }: { eyebrow: string; title: 
   )
 }
 
-function PhotoPlaceholder({ label, className = '' }: { label: string; className?: string }) {
-  return (
-    <div
-      className={`flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-navy-50 via-white to-leaf-50 text-center text-navy-600/70 ${className}`}
-    >
-      <span className="grid h-14 w-14 place-items-center rounded-full bg-white shadow-soft">
-        <UserIcon className="h-7 w-7 text-navy-600/60" />
-      </span>
-      <span className="max-w-[16rem] px-6 text-sm">{label}</span>
-    </div>
-  )
-}
-
 export default function Home() {
   return (
     <main id="top" className="overflow-x-hidden">
@@ -164,7 +153,7 @@ export default function Home() {
               Expert physiotherapy <span className="text-leaf-600">at home</span> in Delhi NCR
             </h1>
             <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-navy-600 lg:mx-0 lg:text-xl">
-              Fast pain relief & recovery — by certified physiotherapists. Professional treatment in the comfort of your home.
+              Fast pain relief & recovery by certified physiotherapists. Professional treatment in the comfort of your home.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">
@@ -196,9 +185,10 @@ export default function Home() {
 
           <div className="relative mx-auto w-full max-w-md lg:max-w-none">
             <div className="absolute -inset-3 -z-10 rotate-2 rounded-[2rem] bg-gradient-to-br from-leaf-200 to-aqua-100" />
-            <PhotoPlaceholder
-              label="Professional photo: Dr. Anurag treating patient at home"
-              className="aspect-[4/5] w-full rounded-[1.75rem] shadow-lift sm:aspect-[4/3] lg:aspect-[4/5]"
+            <img
+              src="/dr-anurag.jpg"
+              alt="Dr. Anurag Saini, physiotherapist"
+              className="aspect-[4/5] w-full rounded-[1.75rem] object-cover object-[center_20%] shadow-lift sm:aspect-[4/3] lg:aspect-[4/5]"
             />
             <div className="absolute -bottom-5 left-4 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 shadow-lift sm:left-6">
               <span className="grid h-10 w-10 place-items-center rounded-full bg-leaf-50 text-leaf-600">
@@ -211,7 +201,7 @@ export default function Home() {
             </div>
             <div className="absolute -top-4 right-4 hidden items-center gap-2 rounded-2xl bg-white px-4 py-3 shadow-lift sm:flex">
               <Stars className="h-4 w-4" />
-              <span className="text-sm font-bold text-navy-900">4.9</span>
+              <span className="text-sm font-bold text-navy-900">5.0</span>
             </div>
           </div>
         </div>
@@ -279,7 +269,7 @@ export default function Home() {
                   </span>
                   <div>
                     <p className="font-semibold text-navy-900">{t.name}</p>
-                    <p className="text-sm text-navy-600">{t.location}, Delhi NCR</p>
+                    <p className="text-sm text-navy-600">{t.location}</p>
                   </div>
                 </figcaption>
               </figure>
@@ -287,10 +277,10 @@ export default function Home() {
           </div>
 
           <div className="mx-auto mt-10 flex max-w-md items-center justify-center gap-4 rounded-full bg-white px-6 py-4 shadow-soft">
-            <span className="text-3xl font-extrabold text-navy-900">4.9</span>
+            <span className="text-3xl font-extrabold text-navy-900">5.0</span>
             <div>
               <Stars />
-              <p className="mt-0.5 text-sm text-navy-600">Based on 150+ Google Reviews</p>
+              <p className="mt-0.5 text-sm text-navy-600">Rated 5 stars on Google</p>
             </div>
           </div>
         </div>
@@ -301,17 +291,19 @@ export default function Home() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-20">
           <div className="relative isolate mx-auto w-full max-w-sm lg:max-w-md">
             <div className="absolute -bottom-4 -right-4 -z-10 h-full w-full rounded-[2rem] bg-leaf-100" />
-            <PhotoPlaceholder
-              label="Professional headshot: Dr. Anurag Kumar"
-              className="aspect-[4/5] w-full rounded-[1.75rem] shadow-soft"
+            <img
+              src="/dr-anurag.jpg"
+              alt="Dr. Anurag Saini in his physiotherapy clinic"
+              loading="lazy"
+              className="aspect-[4/5] w-full rounded-[1.75rem] object-cover object-top shadow-soft"
             />
           </div>
 
           <div>
             <span className="eyebrow">Meet Your Physiotherapist</span>
-            <h2 className="section-title mt-4">Dr. Anurag Kumar</h2>
+            <h2 className="section-title mt-4">Dr. Anurag Saini</h2>
             <p className="mt-6 text-lg leading-relaxed text-navy-700">
-              I&apos;m a certified physiotherapist with over 8 years of experience helping patients recover from pain, injuries, and surgeries — right in the comfort of their homes.
+              I&apos;m a certified physiotherapist with over 6 years of experience helping patients recover from pain, injuries, and surgeries, right in the comfort of their homes.
             </p>
             <p className="mt-4 leading-relaxed text-navy-600">
               I combine modern rehabilitation methods with personalized care to help you move better, heal faster, and stay pain-free. My goal is to provide the same quality treatment you&apos;d receive in a clinic, but with the convenience and comfort of home care.

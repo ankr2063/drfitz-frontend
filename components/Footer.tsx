@@ -60,7 +60,7 @@ export default function Footer() {
                 <li className="flex items-center gap-2.5"><MapPinIcon className="h-4 w-4 shrink-0 text-leaf-400" />Delhi NCR (All Areas)</li>
                 <li className="flex items-center gap-2.5"><PhoneIcon className="h-4 w-4 shrink-0 text-leaf-400" /><a href={PHONE_HREF} className="hover:text-white">{PHONE_DISPLAY}</a></li>
                 <li className="flex items-center gap-2.5"><MailIcon className="h-4 w-4 shrink-0 text-leaf-400" /><a href={`mailto:${EMAIL}`} className="break-all hover:text-white">{EMAIL}</a></li>
-                <li className="flex items-center gap-2.5"><ClockIcon className="h-4 w-4 shrink-0 text-leaf-400" />7 AM – 9 PM (7 Days)</li>
+                <li className="flex items-center gap-2.5"><ClockIcon className="h-4 w-4 shrink-0 text-leaf-400" />7 AM to 9 PM (7 Days)</li>
               </ul>
             </div>
           </div>

@@ -17,9 +17,9 @@ export default function PrivacyPolicy() {
       <h2>1. Information we collect</h2>
       <p>When you fill in our appointment form, message us on WhatsApp, call or email us, we may collect:</p>
       <ul>
-        <li><strong>Contact details</strong> &mdash; your name, mobile number and email address.</li>
-        <li><strong>Visit details</strong> &mdash; your address or area in Delhi NCR and your preferred date and time.</li>
-        <li><strong>Health information</strong> &mdash; the pain area or condition you tell us about, and any notes you choose to share. During treatment we also keep clinical notes about your assessment and progress.</li>
+        <li><strong>Contact details</strong>: your name, mobile number and email address.</li>
+        <li><strong>Visit details</strong>: your address or area in Delhi NCR and your preferred date and time.</li>
+        <li><strong>Health information</strong>: the pain area or condition you tell us about, and any notes you choose to share. During treatment we also keep clinical notes about your assessment and progress.</li>
       </ul>
       <p>
         We do not ask for payment card details on this website. We do not knowingly collect information from children except through a parent or guardian who books on their behalf.

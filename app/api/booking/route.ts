@@ -49,9 +49,9 @@ async function sendEmail(b: Booking) {
     ['Name', b.name],
     ['Phone', b.phone],
     ['Address', b.address],
-    ['Pain area', b.painArea || '—'],
-    ['Preferred time', b.time || '—'],
-    ['Condition', b.notes || '—'],
+    ['Pain area', b.painArea || 'Not given'],
+    ['Preferred time', b.time || 'Not given'],
+    ['Condition', b.notes || 'Not given'],
     ['Received', formatDate()],
   ]
 
