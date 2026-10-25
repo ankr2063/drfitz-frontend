@@ -13,7 +13,7 @@ import {
   UsersIcon,
   WhatsAppIcon,
 } from '@/components/icons'
-import { PHONE_HREF, WHATSAPP_HREF } from '@/components/site'
+import { PHONE_HREF, SHOW_CLINIC, WHATSAPP_HREF } from '@/components/site'
 import BookingForm from '@/components/BookingForm'
 import ClinicLocation from '@/components/ClinicLocation'
 
@@ -431,7 +431,7 @@ export default function Home() {
         </div>
       </section>
 
-      <ClinicLocation />
+      {SHOW_CLINIC && <ClinicLocation />}
 
       {/* FAQ */}
       <section id="faq" className="bg-navy-50/60 px-4 py-20 sm:px-6 lg:px-8 lg:py-28">

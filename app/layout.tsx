@@ -11,6 +11,7 @@ import {
   CLINIC_NAME,
   EMAIL,
   PHONE_HREF,
+  SHOW_CLINIC,
   SITE_URL,
   WHATSAPP_HREF,
 } from '@/components/site'
@@ -34,7 +35,7 @@ const businessJsonLd = {
   logo: `${SITE_URL}/logo.png`,
   telephone: PHONE_HREF.replace('tel:', ''),
   email: EMAIL,
-  hasMap: CLINIC_MAPS_URL,
+  ...(SHOW_CLINIC ? { hasMap: CLINIC_MAPS_URL } : {}),
   address: {
     '@type': 'PostalAddress',
     ...(CLINIC_ADDRESS ? { streetAddress: CLINIC_ADDRESS } : {}),
@@ -42,7 +43,7 @@ const businessJsonLd = {
     addressRegion: 'Delhi',
     addressCountry: 'IN',
   },
-  geo: { '@type': 'GeoCoordinates', latitude: CLINIC_LAT, longitude: CLINIC_LNG },
+  ...(SHOW_CLINIC ? { geo: { '@type': 'GeoCoordinates', latitude: CLINIC_LAT, longitude: CLINIC_LNG } } : {}),
   areaServed: ['Delhi', 'Gurgaon', 'Noida', 'Faridabad', 'Ghaziabad'],
   priceRange: '₹₹',
 }
@@ -51,7 +52,7 @@ const navLinks = [
   { href: '/#services', label: 'Services' },
   { href: '/#about', label: 'About' },
   { href: '/#testimonials', label: 'Reviews' },
-  { href: '/#clinic', label: 'Clinic' },
+  ...(SHOW_CLINIC ? [{ href: '/#clinic', label: 'Clinic' }] : []),
   { href: '/#faq', label: 'FAQ' },
 ]
 

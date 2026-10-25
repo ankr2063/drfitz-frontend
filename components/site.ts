@@ -4,6 +4,9 @@ export const WHATSAPP_HREF = 'https://wa.me/919810173504'
 export const EMAIL = 'dr.fitzphysiocare@gmail.com'
 export const SITE_URL = 'https://www.drfitz.in'
 
+// Set to true to show the clinic map section, menu link and footer address
+export const SHOW_CLINIC: boolean = false
+
 export const CLINIC_NAME = 'Dr Fitz Health And Wellness'
 // Street address shown on the site; fill in to replace the area-only fallback
 export const CLINIC_ADDRESS: string = ''
